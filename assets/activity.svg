@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 276" width="900" height="345" role="img">
+  <title>Public contributions · monthly commits</title>
+  <defs>
+    <linearGradient id="sea" x2="1" y2="1">
+      <stop stop-color="#102940"/><stop offset="1" stop-color="#225469"/>
+    </linearGradient>
+    <linearGradient id="sunset" x2="0" y2="1">
+      <stop stop-color="#ffbe89"/><stop offset="1" stop-color="#f18a71"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="276" rx="18" fill="url(#sea)"/>
+  <path d="M0 204 Q150 155 360 201 T720 178 V276 H0" fill="#68c8cb" opacity=".055"/>
+  <path d="M0 182 Q204 241 380 195 T720 210 V276 H0" fill="#68c8cb" opacity=".065"/>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#d2e9ee">
+    <path d="M240 26V84 M480 26V84" stroke="#497083"/>
+    <path d="M28 105H692 M28 230H692" stroke="#81b0bf" opacity=".4"/>
+    <text x="120" y="56" font-size="40" font-weight="700" fill="#fff">1,179</text>
+    <text x="120" y="85" font-size="21">Commits</text>
+    <text x="360" y="56" font-size="40" font-weight="700" fill="#fff">98</text>
+    <text x="360" y="85" font-size="21">Pull requests</text>
+    <text x="600" y="56" font-size="40" font-weight="700" fill="#fff">8</text>
+    <text x="600" y="85" font-size="21">Repositories</text>
+    <rect x="37" y="230" width="30" height="0" rx="4" fill="#86d8d4"><title>2026-01: 0</title></rect>
+    <text x="52" y="258" font-size="19">01</text>
+    <rect x="93" y="230" width="30" height="0" rx="4" fill="#86d8d4"><title>2026-02: 0</title></rect>
+    <text x="108" y="258" font-size="19">02</text>
+    <rect x="149" y="230" width="30" height="0" rx="4" fill="#86d8d4"><title>2026-03: 0</title></rect>
+    <text x="164" y="258" font-size="19">03</text>
+    <rect x="205" y="227" width="30" height="3" rx="4" fill="#86d8d4"><title>2026-04: 1</title></rect>
+    <text x="220" y="219" font-size="18" fill="#fff">1</text>
+    <text x="220" y="258" font-size="19">04</text>
+    <rect x="261" y="230" width="30" height="0" rx="4" fill="#86d8d4"><title>2026-05: 0</title></rect>
+    <text x="276" y="258" font-size="19">05</text>
+    <rect x="317" y="148" width="30" height="82" rx="4" fill="#86d8d4"><title>2026-06: 459</title></rect>
+    <text x="332" y="140" font-size="18" fill="#fff">459</text>
+    <text x="332" y="258" font-size="19">06</text>
+    <rect x="373" y="223" width="30" height="7" rx="4" fill="#86d8d4"><title>2026-07: 37</title></rect>
+    <text x="388" y="215" font-size="18" fill="#fff">37</text>
+    <text x="388" y="258" font-size="19">07</text>
+    <rect x="429" y="211" width="30" height="19" rx="4" fill="#86d8d4"><title>2026-08: 106</title></rect>
+    <text x="444" y="203" font-size="18" fill="#fff">106</text>
+    <text x="444" y="258" font-size="19">08</text>
+    <rect x="485" y="224" width="30" height="6" rx="4" fill="#86d8d4"><title>2026-09: 36</title></rect>
+    <text x="500" y="216" font-size="18" fill="#fff">36</text>
+    <text x="500" y="258" font-size="19">09</text>
+    <rect x="541" y="221" width="30" height="9" rx="4" fill="#86d8d4"><title>2026-10: 53</title></rect>
+    <text x="556" y="213" font-size="18" fill="#fff">53</text>
+    <text x="556" y="258" font-size="19">10</text>
+    <rect x="597" y="219" width="30" height="11" rx="4" fill="#86d8d4"><title>2026-11: 60</title></rect>
+    <text x="612" y="211" font-size="18" fill="#fff">60</text>
+    <text x="612" y="258" font-size="19">11</text>
+    <rect x="653" y="154" width="30" height="76" rx="4" fill="url(#sunset)"><title>2026-12: 427</title></rect>
+    <text x="668" y="146" font-size="18" fill="#fff">427</text>
+    <text x="668" y="258" font-size="19">12</text>
+  </g>
+</svg>

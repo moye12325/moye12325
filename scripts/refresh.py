@@ -11,6 +11,8 @@ from urllib.parse import quote
 from urllib.request import urlopen
 from xml.etree import ElementTree as ET
 
+from terminal import chart
+
 ROOT = Path(__file__).resolve().parents[1]
 USER = 'moye12325'
 CST = timezone(timedelta(hours=8))
@@ -21,7 +23,15 @@ def gh(endpoint, query=None):
     args = ['gh', 'api', endpoint]
     if query:
         args += ['-f', f'query={query}']
-    data = json.loads(subprocess.check_output(args, timeout=60))
+    # Only retry read-only requests on a transient TLS failure, never API errors.
+    for attempt in range(3):
+        try:
+            data = json.loads(subprocess.check_output(args, timeout=60, stderr=subprocess.PIPE))
+            break
+        except subprocess.CalledProcessError as exc:
+            if attempt == 2 or b'TLS handshake timeout' not in (exc.stderr or b''):
+                print((exc.stderr or b'').decode(errors='replace')[:300])
+                raise
     if data.get('errors') or data.get('incomplete_results'):
         raise ValueError('Incomplete GitHub response')
     return data
@@ -64,6 +74,33 @@ def commits(items):
         rows.append(f'- `{day:%m-%d}` **[{label(short)}]({url})** · {label(title)}')
         if len(rows) == 6:
             break
+    return '\n'.join(rows)
+
+
+PROJECTS = {
+    'Vestige': '摄影选片和批量导出',
+    'FuckTUN': '管理开发环境中的网络配置',
+    'de-ai-flavor': '技术写作和改稿校验',
+}
+
+
+def projects(repos):
+    by_name = {repo['full_name']: repo for repo in repos}
+    expected = {f'{USER}/{name}' for name in PROJECTS}
+    if set(by_name) != expected or len(repos) != len(expected):
+        raise ValueError('Unexpected project list')
+    rows = []
+    for name, description in PROJECTS.items():
+        full = f'{USER}/{name}'
+        repo = by_name[full]
+        if repo.get('private') is not False or not isinstance(repo.get('archived'), bool):
+            raise ValueError('Missing public project status')
+        pushed = datetime.fromisoformat(repo['pushed_at'])
+        if pushed.tzinfo is None:
+            raise ValueError('Missing push time zone')
+        state = '已归档' if repo['archived'] else '公开'
+        rows.append(f'- **[{name}](https://github.com/{full})** · {description}<br>'
+                    f'  `{state}` 最近推送 `{pushed.astimezone(CST):%Y-%m-%d}`')
     return '\n'.join(rows)
 
 
@@ -138,38 +175,10 @@ def replace(text, key, new):
     return text.split(left)[0] + left + '\n' + new + '\n' + right + text.split(right)[1]
 
 
-def chart(starts, values, prs, repos):
-    """A self-contained card in the colours of the coast banner."""
-    svg = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 276" width="900" height="345" role="img">
-  <title>Public contributions · monthly commits</title>
-  <defs>
-    <linearGradient id="sea" x2="1" y2="1">
-      <stop stop-color="#102940"/><stop offset="1" stop-color="#225469"/>
-    </linearGradient>
-    <linearGradient id="sunset" x2="0" y2="1">
-      <stop stop-color="#ffbe89"/><stop offset="1" stop-color="#f18a71"/>
-    </linearGradient>
-  </defs>
-  <rect width="720" height="276" rx="18" fill="url(#sea)"/>
-  <path d="M0 204 Q150 155 360 201 T720 178 V276 H0" fill="#68c8cb" opacity=".055"/>
-  <path d="M0 182 Q204 241 380 195 T720 210 V276 H0" fill="#68c8cb" opacity=".065"/>
-  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#d2e9ee">
-    <path d="M240 26V84 M480 26V84" stroke="#497083"/>
-    <path d="M28 105H692 M28 230H692" stroke="#81b0bf" opacity=".4"/>''']
-    for x, value, name in [(120, sum(values), 'Commits'), (360, prs, 'Pull requests'), (600, repos, 'Repositories')]:
-        svg.append(f'    <text x="{x}" y="56" font-size="40" font-weight="700" fill="#fff">{value:,}</text>')
-        svg.append(f'    <text x="{x}" y="85" font-size="21">{name}</text>')
-    peak = max(1, max(values))
-    for i, (start, n) in enumerate(zip(starts, values)):
-        x = 52 + 56 * i
-        height = max(3, round(n / peak * 82)) if n else 0
-        fill = 'url(#sunset)' if i == 11 else '#86d8d4'
-        svg.append(f'    <rect x="{x-15}" y="{230-height}" width="30" height="{height}" rx="4" fill="{fill}">'
-                   f'<title>{start:%Y-%m}: {n}</title></rect>')
-        if n:
-            svg.append(f'    <text x="{x}" y="{222-height}" font-size="18" fill="#fff">{n}</text>')
-        svg.append(f'    <text x="{x}" y="258" font-size="19">{start:%m}</text>')
-    return '\n'.join(svg + ['  </g>', '</svg>', ''])
+def summary(starts, values, prs, repos):
+    return ('![每月公开提交，绿色为本月](assets/activity.svg)\n\n'
+            f'**{starts[0]:%Y.%m} – {starts[-1]:%Y.%m}** · 公开贡献<br>\n'
+            f'{sum(values):,} 次提交 · {prs:,} 个 PR · {repos:,} 个仓库')
 
 
 def main():
@@ -177,17 +186,18 @@ def main():
     starts = months(now.date())
     values, prs, repos = contributions(starts, now)
     svg = chart(starts, values, prs, repos)
-    stats = (f'![公开提交 {sum(values)} 次，PR {prs} 个，涉及 {repos} 个仓库](assets/activity.svg)\n\n'
-             f'**{starts[0]:%Y.%m} – {starts[-1]:%Y.%m}** · 公开仓库 · 每月提交数（橙色为本月）')
+    stats = summary(starts, values, prs, repos)
     result = gh(f'search/commits?q=author%3A{USER}+is%3Apublic+merge%3Afalse'
                 '&sort=author-date&order=desc&per_page=100')
     with urlopen('https://www.kanes.top/rss.xml', timeout=25) as response:
         if response.url != 'https://www.kanes.top/rss.xml':
             raise ValueError('Unexpected RSS redirect')
         articles = posts(response.read(2_000_000))
+    catalog = projects([gh(f'repos/{USER}/{name}') for name in PROJECTS])
     readme = ROOT / 'README.md'
     text = readme.read_text(encoding='utf-8')
-    for key, new in [('stats', stats), ('commits', commits(result['items'])), ('posts', articles)]:
+    for key, new in [('stats', stats), ('commits', commits(result['items'])),
+                     ('projects', catalog), ('posts', articles)]:
         text = replace(text, key, new)
     for path, data in [(readme, text), (ROOT / 'assets/activity.svg', svg)]:
         if not path.exists() or path.read_text(encoding='utf-8') != data:

@@ -25,25 +25,25 @@
 ![每月公开提交，绿色为本月](assets/activity.svg)
 
 **2026.01 – 2026.12** · 公开贡献<br>
-1,195 次提交 · 102 个 PR · 8 个仓库
+1,330 次提交 · 140 个 PR · 8 个仓库
 <!-- /profile:stats -->
 
 ### `git log` · 最近提交
 
 <!-- profile:commits -->
-- `12-28` **[Vestige](https://github.com/moye12325/Vestige/commit/9c65f6ffe26cf4d585ce867df7dda47e9f5ac827)** · T9: evaluate resolution and stratified samples against 102 full-size pairs
-- `12-28` **[Vestige](https://github.com/moye12325/Vestige/commit/8124be80e8d697fc663d93944b78a9ee78bd33d5)** · T9: measure new channel clipping at preview and full size using the same Auto settings
-- `12-27` **[FuckTUN](https://github.com/moye12325/FuckTUN/commit/1b3e578a067ab8fc2dc9ce3c98194f37ab0cecad)** · release: package v0.3.0 source hub and document all public benchmark outcomes
-- `12-27` **[FuckTUN](https://github.com/moye12325/FuckTUN/commit/b9f89479dce8e3b0f0079984a4a1b756a990f4f8)** · record source hub verification, incomplete public benchmark and next handoff
-- `12-26` **[Blog](https://github.com/moye12325/moye12325.github.io/commit/4e999d833a8959d0a2bd8094230b16bf25372e02)** · 用海岸题图和个人签名衔接博客与 GitHub
-- `12-26` **[Blog](https://github.com/moye12325/moye12325.github.io/commit/3d9cd92df69d2419e69094dc44bed279a0752c4f)** · 让 Moye 的个人介绍连到可核验的作品和反馈入口
+- `12-29` **[Vestige](https://github.com/moye12325/Vestige/commit/0891474096f8b537b70fc2a1ebc25d8fc7ec7878)** · 记录官网生产部署、线上双语浏览器验证和实际页面截图
+- `12-29` **[Vestige](https://github.com/moye12325/Vestige/commit/9a5e99ab3440af7e48e4458a231f89f6a69c586b)** · T12 写任务前核对已打开原片，校验预留输出，补充交叉验收与操作说明
+- `12-28` **[codex-provider-hub](https://github.com/AI-Routing-Research-Institute/codex-provider-hub/commit/afc6dfc371febc85ed3e5491a436a4493e50e0b0)** · ✨ feat(proxy): 联动供应商默认模型并诊断模型拒绝与真实请求
+- `12-28` **[FuckTUN](https://github.com/moye12325/FuckTUN/commit/0e70cf2c36fc44c938e45ec3149d43b58caa547f)** · Publish bilingual author statement separately from the MIT license
+- `12-28` **[FuckTUN](https://github.com/moye12325/FuckTUN/commit/a2e5325745bab7c3d4ebb2ebe9bf9b983c8e2560)** · show real workflows and both recorded npm runs on a bilingual product site
+- `12-28` **[codex-provider-hub](https://github.com/AI-Routing-Research-Institute/codex-provider-hub/commit/9b0b7a7dda2c21956295ce8528fd5b8632b54bf7)** · 🐞 fix(proxy): 保留明确拒绝的上游状态和原因并停止无效重试
 <!-- /profile:commits -->
 
 ### `ls ~/projects` · 开源与协作
 
 <!-- profile:projects -->
-- **[Vestige](https://github.com/moye12325/Vestige)** · 摄影选片和批量导出<br>  `公开` 最近推送 `2026-12-28`
-- **[FuckTUN](https://github.com/moye12325/FuckTUN)** · 管理开发环境中的网络配置<br>  `公开` 最近推送 `2026-12-27`
+- **[Vestige](https://github.com/moye12325/Vestige)** · 摄影选片和批量导出<br>  `公开` 最近推送 `2026-12-29`
+- **[FuckTUN](https://github.com/moye12325/FuckTUN)** · 管理开发环境中的网络配置<br>  `公开` 最近推送 `2026-12-28`
 - **[de-ai-flavor](https://github.com/moye12325/de-ai-flavor)** · 技术写作和改稿校验<br>  `公开` 最近推送 `2026-10-21`
 <!-- /profile:projects -->
 

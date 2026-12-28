@@ -25,16 +25,16 @@
 ![每月公开提交，绿色为本月](assets/activity.svg)
 
 **2026.01 – 2026.12** · 公开贡献<br>
-1,189 次提交 · 101 个 PR · 8 个仓库
+1,195 次提交 · 102 个 PR · 8 个仓库
 <!-- /profile:stats -->
 
 ### `git log` · 最近提交
 
 <!-- profile:commits -->
-- `12-28` **[Vestige](https://github.com/moye12325/Vestige/commit/e4920999afee7e82dda23cbd490e43a54bc0d5e8)** · T9: record the quick-edit roadmap and add offline Auto comparisons
+- `12-28` **[Vestige](https://github.com/moye12325/Vestige/commit/9c65f6ffe26cf4d585ce867df7dda47e9f5ac827)** · T9: evaluate resolution and stratified samples against 102 full-size pairs
+- `12-28` **[Vestige](https://github.com/moye12325/Vestige/commit/8124be80e8d697fc663d93944b78a9ee78bd33d5)** · T9: measure new channel clipping at preview and full size using the same Auto settings
 - `12-27` **[FuckTUN](https://github.com/moye12325/FuckTUN/commit/1b3e578a067ab8fc2dc9ce3c98194f37ab0cecad)** · release: package v0.3.0 source hub and document all public benchmark outcomes
 - `12-27` **[FuckTUN](https://github.com/moye12325/FuckTUN/commit/b9f89479dce8e3b0f0079984a4a1b756a990f4f8)** · record source hub verification, incomplete public benchmark and next handoff
-- `12-26` **[Vestige](https://github.com/moye12325/Vestige/commit/eb51d024fde98f9bcfb6174e128b910731270d05)** · 记录 Preview.9 标签构建、附件校验与异机验收交接
 - `12-26` **[Blog](https://github.com/moye12325/moye12325.github.io/commit/4e999d833a8959d0a2bd8094230b16bf25372e02)** · 用海岸题图和个人签名衔接博客与 GitHub
 - `12-26` **[Blog](https://github.com/moye12325/moye12325.github.io/commit/3d9cd92df69d2419e69094dc44bed279a0752c4f)** · 让 Moye 的个人介绍连到可核验的作品和反馈入口
 <!-- /profile:commits -->

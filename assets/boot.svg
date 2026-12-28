@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 348" width="1000" height="435" role="img">
+<title>Moye OS · @moye12325 · AI, desktop apps and photography</title>
+<defs>
+ <linearGradient id="ice" x2="1" y2="0.3"><stop stop-color="#4e8cff"/><stop offset="1" stop-color="#58f5ff"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#1354ad" stop-opacity=".37"/><stop offset="1" stop-color="#0a245c" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#213659" opacity=".45"/><circle r="1.5" fill="#305887"/></pattern>
+</defs>
+<style>
+text {font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+
+@keyframes scan {0%,100%{transform:translateY(0);opacity:0} 12%,75%{opacity:1} 90%{transform:translateY(236px);opacity:0}}
+@keyframes blink {0%,45%,51%,100%{transform:scaleY(1)} 48%{transform:scaleY(.08)}}
+@keyframes drift {0%,100%{transform:translateY(3px)} 50%{transform:translateY(-5px)}}
+@keyframes pulse {50%{opacity:.16}}
+@keyframes type {0%,4%,98%,100%{transform:scaleX(0)} 27%,93%{transform:scaleX(1)}}
+@keyframes caret {0%,4%,98%,100%{transform:translateX(0)} 27%,93%{transform:translateX(214px)}}
+@keyframes cycle {0%,29%{opacity:1;transform:translateY(0)} 32%,96%{opacity:0;transform:translateY(-4px)} 97%{opacity:0;transform:translateY(4px)} 100%{opacity:1;transform:translateY(0)}}
+.caret {transform:translateX(214px);animation:caret 9s steps(13,end) infinite,pulse 1s steps(2,end) infinite}
+.typing {transform-origin:342px 0;animation:type 9s steps(13,end) infinite}
+.eyes {transform-origin:140px 180px;animation:blink 3.2s linear infinite}
+.cat {animation:drift 4s ease-in-out infinite}
+.scan {animation:scan 3.6s linear infinite}
+.cursor {animation:pulse 1s steps(2,end) infinite}
+.focus {animation:cycle 9s linear infinite}
+
+@media (prefers-reduced-motion: reduce) {* { animation: none !important } }
+</style>
+<rect x="1" y="1" width="798" height="346" rx="16" fill="#060d1a" stroke="#253c5c" stroke-width="2"/>
+<g fill="#dceeff"><defs><clipPath id="input"><rect class="typing" x="342" y="246" width="214" height="35"/></clipPath></defs>
+<path fill="#101d30" d="M2 46V16Q2 2 16 2H784Q798 2 798 16V46Z"/>
+<circle cx="25" cy="24" r="6" fill="#ff6d83"/><circle cx="46" cy="24" r="6" fill="#ffcf66"/><circle cx="67" cy="24" r="6" fill="#42e49a"/>
+<rect x="3" y="47" width="794" height="296" rx="12" fill="url(#grid)"/>
+<ellipse cx="136" cy="191" rx="200" ry="196" fill="url(#glow)"/>
+<path d="M23 83V65H41M239 65H257V83M23 294V312H41M239 312H257V294" fill="none" stroke="#4485ef" stroke-width="2"/>
+<circle class="cursor" cx="679" cy="23" r="5" fill="#4cf4b2"/>
+<text x="400" y="31" font-size="20" fill="#a4bedf" text-anchor="middle">moye@github : ~</text>
+<text x="694" y="30" font-size="18" fill="#57f3af" >MOYE OS</text>
+<g class="cat">
+<text x="24" y="90" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">   /+                   +\   </text>
+<text x="24" y="102" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">   /##+               +##\   </text>
+<text x="24" y="114" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">  /#==##+           +##==#\  </text>
+<text x="24" y="126" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">  /#:.=###+++++++++###=.:#\  </text>
+<text x="24" y="138" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">  |#:.=###############=.:#|  </text>
+<text x="24" y="150" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">  |#######################|  </text>
+<text x="24" y="162" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold"> /######+++++++++++++######\ </text>
+<text x="24" y="174" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold"> +####/               \####+ </text>
+<text x="24" y="186" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">[+###|                 |###+]</text>
+<text x="24" y="198" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">[+###|                 |###+]</text>
+<text x="24" y="210" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">[+###|                 |###+]</text>
+<text x="24" y="222" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold"> +####\     +. .+     /####+ </text>
+<text x="24" y="234" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">  +####+++++++=+++++++####+  </text>
+<text x="24" y="246" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">   =+###################+=   </text>
+<text x="24" y="258" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">     :=+#############+=:     </text>
+<text x="24" y="270" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">        +===========+        </text>
+<text x="24" y="282" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">       +###[  &gt;_  ]###+      </text>
+<text x="24" y="294" font-size="14" fill="url(#ice)" xml:space="preserve" textLength="232" lengthAdjust="spacingAndGlyphs" font-weight="bold">      /###=+=====+=###\      </text>
+<g class="eyes" fill="#65ffff"><rect x="100" y="169" width="14" height="23" rx="5"/><rect x="166" y="169" width="14" height="23" rx="5"/></g></g>
+<g class="scan"><path stroke="#55ecef" d="M31 76H252"/><rect x="31" y="76" width="221" height="5" fill="#50faff" opacity=".12"/></g>
+<text x="303" y="91" font-size="26" fill="#52efb3" >$</text>
+<text x="342" y="91" font-size="26" fill="#dceeff" >whoami</text>
+<text x="486" y="91" font-size="26" fill="#8aa9d1" >@moye12325</text>
+<path fill="url(#ice)" d="
+M305 112h15v15h-15Z
+M373 112h15v15h-15Z
+M305 129h15v15h-15Z
+M322 129h15v15h-15Z
+M356 129h15v15h-15Z
+M373 129h15v15h-15Z
+M305 146h15v15h-15Z
+M339 146h15v15h-15Z
+M373 146h15v15h-15Z
+M305 163h15v15h-15Z
+M339 163h15v15h-15Z
+M373 163h15v15h-15Z
+M305 180h15v15h-15Z
+M373 180h15v15h-15Z
+M305 197h15v15h-15Z
+M373 197h15v15h-15Z
+M305 214h15v15h-15Z
+M373 214h15v15h-15Z
+M424 112h15v15h-15Z
+M441 112h15v15h-15Z
+M458 112h15v15h-15Z
+M407 129h15v15h-15Z
+M475 129h15v15h-15Z
+M407 146h15v15h-15Z
+M475 146h15v15h-15Z
+M407 163h15v15h-15Z
+M475 163h15v15h-15Z
+M407 180h15v15h-15Z
+M475 180h15v15h-15Z
+M407 197h15v15h-15Z
+M475 197h15v15h-15Z
+M424 214h15v15h-15Z
+M441 214h15v15h-15Z
+M458 214h15v15h-15Z
+M509 112h15v15h-15Z
+M577 112h15v15h-15Z
+M509 129h15v15h-15Z
+M577 129h15v15h-15Z
+M509 146h15v15h-15Z
+M577 146h15v15h-15Z
+M526 163h15v15h-15Z
+M560 163h15v15h-15Z
+M543 180h15v15h-15Z
+M543 197h15v15h-15Z
+M543 214h15v15h-15Z
+M611 112h15v15h-15Z
+M628 112h15v15h-15Z
+M645 112h15v15h-15Z
+M662 112h15v15h-15Z
+M679 112h15v15h-15Z
+M611 129h15v15h-15Z
+M611 146h15v15h-15Z
+M611 163h15v15h-15Z
+M628 163h15v15h-15Z
+M645 163h15v15h-15Z
+M662 163h15v15h-15Z
+M611 180h15v15h-15Z
+M611 197h15v15h-15Z
+M611 214h15v15h-15Z
+M628 214h15v15h-15Z
+M645 214h15v15h-15Z
+M662 214h15v15h-15Z
+M679 214h15v15h-15Z
+"/><rect class="cursor" x="711" y="214" width="49" height="15" fill="#58efff"/>
+<text x="303" y="274" font-size="26" fill="#52efb3" >$</text>
+<text x="342" y="274" font-size="26" fill="#dceeff" clip-path="url(#input)" textLength="213" lengthAdjust="spacingAndGlyphs">cat focus.txt</text>
+<rect class="caret" x="344" y="253" width="3" height="26" fill="#52efb3"/>
+<text x="304" y="317" font-size="32" fill="#67dfff" class="focus" opacity="1" style="animation-delay:-0s">AI agents + dev tools</text>
+<text x="304" y="317" font-size="32" fill="#67dfff" class="focus" opacity="0" style="animation-delay:-6s">Desktop apps + RAW</text>
+<text x="304" y="317" font-size="32" fill="#67dfff" class="focus" opacity="0" style="animation-delay:-3s">Vision + photography</text></g>
+</svg>

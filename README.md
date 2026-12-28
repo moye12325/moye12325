@@ -1,24 +1,70 @@
-[![Moye · 写工具，也写日记。海边的灯塔亮了。](assets/coast.jpg)](https://www.kanes.top/)
+[![Moye OS · @moye12325，写工具，也写日记。](assets/boot.svg)](https://www.kanes.top/)
 
-<p align="center">
-  <a href="https://www.kanes.top/blog/"><b>读博客</b></a>　 · 　<a href="https://www.kanes.top/projects/"><b>看项目</b></a>　 · 　<a href="https://www.kanes.top/about/"><b>关于我</b></a>
-</p>
+## `cat about.md` · 关于我
 
-你好，我是 **Moye**。我写 AI 应用和摄影工具，也在博客里记下排错过程和生活片段。计算机硕士，参与过量子计算测控系统的开发。
+你好，我是 Moye。写工具，也写日记。以前用 Python 做图像识别，想让电脑从画面里找出一辆车。现在拍完照回家，我更想让它帮我从几百张相似的照片里，挑出值得留下的那几张。
 
-## 从三个小问题说起
+我是计算机硕士，写过 Java 在线判题系统，也参与过量子计算测控系统的开发。最近主要做 **AI 应用、桌面软件和开发者工具**。
 
-**[Vestige](https://github.com/moye12325/Vestige)　·　同名的 JPG 和 RAW 会互相覆盖吗？**<br>
-我给批量装裱加了[导出前的重名检查](https://github.com/moye12325/Vestige/commit/3b64b4bf97b78b237d3fdc7c1ab4e3c8564f488c)，两张照片要写到同一个文件时，先提醒你改名。
+### `cat focus.txt` · 最近在做什么
 
-**[MailMind](https://github.com/Vibe-Coding-X/mailmind-ai-email-copilot)　·　读完摘要，还得切回各个邮箱吗？**<br>
-我修复了[跨邮箱处理摘要条目](https://github.com/Vibe-Coding-X/mailmind-ai-email-copilot/commit/54c4e046d859d18016c6c604dd281b0385ab3e58)时的问题，给「完成」「忽略」「稍后处理」都补了测试。
+- **AI 协作**　把需求拆成能验收的 Issue，让 Agent 写第一版，自己看差异、跑测试、提 PR。
+- **摄影工作流**　把选片、处理 RAW 和批量导出串起来。挑到一半改了主意，每一步都应该能撤销。
+- **开发环境**　排查为什么 Git 能连上，包管理器却超时，让临时网络配置只在当前终端生效。
 
-**[Codex Provider Hub](https://github.com/AI-Routing-Research-Institute/codex-provider-hub)　·　为什么用的不是我选的模型？**<br>
-我调整了[模型映射的优先级](https://github.com/AI-Routing-Research-Institute/codex-provider-hub/commit/3b4b29cfb666c68929aa379607d42df91615cdcc)。没有匹配的规则时，就用你手动选的模型。
+### `ls ~/skills` · 工具箱
+
+![技术栈：Python、TypeScript、C#、Java、Git、OpenCV、Rust、MCP、AI](assets/skills.svg)
+
+**常用**　`Python` `Java` `C#` `TypeScript` `OpenCV` `Git` `Docker` `GitHub Actions`<br>
+**探索**　`Rust` `MCP` `AI Agents`
+
+## `git activity` · 公开贡献
+
+<!-- profile:stats -->
+![每月公开提交，绿色为本月](assets/activity.svg)
+
+**2026.01 – 2026.12** · 公开贡献<br>
+1,189 次提交 · 101 个 PR · 8 个仓库
+<!-- /profile:stats -->
+
+### `git log` · 最近提交
+
+<!-- profile:commits -->
+- `12-28` **[Vestige](https://github.com/moye12325/Vestige/commit/e4920999afee7e82dda23cbd490e43a54bc0d5e8)** · T9: record the quick-edit roadmap and add offline Auto comparisons
+- `12-27` **[FuckTUN](https://github.com/moye12325/FuckTUN/commit/1b3e578a067ab8fc2dc9ce3c98194f37ab0cecad)** · release: package v0.3.0 source hub and document all public benchmark outcomes
+- `12-27` **[FuckTUN](https://github.com/moye12325/FuckTUN/commit/b9f89479dce8e3b0f0079984a4a1b756a990f4f8)** · record source hub verification, incomplete public benchmark and next handoff
+- `12-26` **[Vestige](https://github.com/moye12325/Vestige/commit/eb51d024fde98f9bcfb6174e128b910731270d05)** · 记录 Preview.9 标签构建、附件校验与异机验收交接
+- `12-26` **[Blog](https://github.com/moye12325/moye12325.github.io/commit/4e999d833a8959d0a2bd8094230b16bf25372e02)** · 用海岸题图和个人签名衔接博客与 GitHub
+- `12-26` **[Blog](https://github.com/moye12325/moye12325.github.io/commit/3d9cd92df69d2419e69094dc44bed279a0752c4f)** · 让 Moye 的个人介绍连到可核验的作品和反馈入口
+<!-- /profile:commits -->
+
+### `ls ~/projects` · 开源与协作
+
+<!-- profile:projects -->
+- **[Vestige](https://github.com/moye12325/Vestige)** · 摄影选片和批量导出<br>  `公开` 最近推送 `2026-12-28`
+- **[FuckTUN](https://github.com/moye12325/FuckTUN)** · 管理开发环境中的网络配置<br>  `公开` 最近推送 `2026-12-27`
+- **[de-ai-flavor](https://github.com/moye12325/de-ai-flavor)** · 技术写作和改稿校验<br>  `公开` 最近推送 `2026-10-21`
+<!-- /profile:projects -->
+
+我也参与了两个开源项目：在 [MailMind](https://github.com/Vibe-Coding-X/mailmind-ai-email-copilot) 里处理跨邮箱的邮件摘要，在 [Codex Provider Hub](https://github.com/AI-Routing-Research-Institute/codex-provider-hub) 里改进模型选择和用量展示。
+
+## `cat ~/blog/feed` · 代码之外
+
+我在[博客](https://www.kanes.top/blog/)上写排错笔记，也写读书和生活。
+
+<!-- profile:posts -->
+- `2026-09-23` [一文读懂 LLM 与 Jev](https://www.kanes.top/2026/09/23/%E4%B8%80%E6%96%87%E8%AF%BB%E6%87%82LLM%E4%B8%8EJev/)
+- `2026-09-16` [制表符、空格、手工工具与安全带](https://www.kanes.top/2026/09/16/%E5%88%B6%E8%A1%A8%E7%AC%A6%E3%80%81%E7%A9%BA%E6%A0%BC%E3%80%81%E6%89%8B%E5%B7%A5%E5%B7%A5%E5%85%B7%E4%B8%8E%E5%AE%89%E5%85%A8%E5%B8%A6/)
+- `2026-09-11` [用 AI Agent 自动化 HTTPS 证书同步：acme.sh 多云实践记录](https://www.kanes.top/2026/09/11/%E8%AE%A9AI-Agent%E6%8E%A5%E7%AE%A1HTTPS%E8%AF%81%E4%B9%A6-%E4%B8%80%E6%AC%A1%E9%85%8D%E7%BD%AE%E6%B0%B8%E4%B9%85%E5%85%8D%E7%BB%B4%E6%8A%A4/)
+<!-- /profile:posts -->
+
+### `connect` · 来聊聊
+
+如果你也在用 AI 写软件，或者恰好也喜欢拍照，欢迎[给我留言](https://www.kanes.top/contact/)。
+
+[个人主页](https://www.kanes.top/)　·　[全部项目](https://www.kanes.top/projects/)　·　[关于我](https://www.kanes.top/about/)
 
 ---
-
-写技术稿时，我还用 [de-ai-flavor](https://github.com/moye12325/de-ai-flavor) 核对改写前后的数字、链接和代码。
 
 <p align="center"><i>生活的意义是什么呢？</i></p>

@@ -25,14 +25,14 @@
 ![每月公开提交，绿色为本月](assets/activity.svg)
 
 **2026.01 – 2026.12** · 公开贡献<br>
-1,330 次提交 · 140 个 PR · 8 个仓库
+1,347 次提交 · 150 个 PR · 8 个仓库
 <!-- /profile:stats -->
 
 ### `git log` · 最近提交
 
 <!-- profile:commits -->
-- `12-29` **[Vestige](https://github.com/moye12325/Vestige/commit/0891474096f8b537b70fc2a1ebc25d8fc7ec7878)** · 记录官网生产部署、线上双语浏览器验证和实际页面截图
-- `12-29` **[Vestige](https://github.com/moye12325/Vestige/commit/9a5e99ab3440af7e48e4458a231f89f6a69c586b)** · T12 写任务前核对已打开原片，校验预留输出，补充交叉验收与操作说明
+- `12-29` **[Vestige](https://github.com/moye12325/Vestige/commit/9003571d5e62d457cd91cdf2fb9b2a1e25ddfc61)** · publish searchable bilingual RAW sample results and reproducible Preview.9 camera tes…
+- `12-29` **[Vestige](https://github.com/moye12325/Vestige/commit/a413c5449abf3e3b23f51a0d4c4c90ef0ff61131)** · add English and simplified Chinese desktop UI, language preference and bilingual offl…
 - `12-28` **[codex-provider-hub](https://github.com/AI-Routing-Research-Institute/codex-provider-hub/commit/afc6dfc371febc85ed3e5491a436a4493e50e0b0)** · ✨ feat(proxy): 联动供应商默认模型并诊断模型拒绝与真实请求
 - `12-28` **[FuckTUN](https://github.com/moye12325/FuckTUN/commit/0e70cf2c36fc44c938e45ec3149d43b58caa547f)** · Publish bilingual author statement separately from the MIT license
 - `12-28` **[FuckTUN](https://github.com/moye12325/FuckTUN/commit/a2e5325745bab7c3d4ebb2ebe9bf9b983c8e2560)** · show real workflows and both recorded npm runs on a bilingual product site
@@ -43,7 +43,7 @@
 
 <!-- profile:projects -->
 - **[Vestige](https://github.com/moye12325/Vestige)** · 摄影选片和批量导出<br>  `公开` 最近推送 `2026-12-29`
-- **[FuckTUN](https://github.com/moye12325/FuckTUN)** · 管理开发环境中的网络配置<br>  `公开` 最近推送 `2026-12-28`
+- **[FuckTUN](https://github.com/moye12325/FuckTUN)** · 管理开发环境中的网络配置<br>  `公开` 最近推送 `2026-12-29`
 - **[de-ai-flavor](https://github.com/moye12325/de-ai-flavor)** · 技术写作和改稿校验<br>  `公开` 最近推送 `2026-10-21`
 <!-- /profile:projects -->
 

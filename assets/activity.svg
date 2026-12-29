@@ -18,7 +18,7 @@ text {font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
 <g fill="#dceeff"><ellipse cx="386" cy="139" rx="480" ry="180" fill="url(#glow)"/>
 <path d="M267 22V88M533 22V88M22 108H778M22 256H778" stroke="#28466a"/>
 <defs><clipPath id="plot"><rect x="20" y="148" width="760" height="108"/></clipPath></defs>
-<text x="134" y="57" font-size="45" fill="#72eaff" text-anchor="middle" font-weight="bold">1,347</text>
+<text x="134" y="57" font-size="45" fill="#72eaff" text-anchor="middle" font-weight="bold">1,378</text>
 <text x="134" y="89" font-size="23" fill="#bbd3f2" text-anchor="middle">Commits</text>
 <text x="400" y="57" font-size="45" fill="#72eaff" text-anchor="middle" font-weight="bold">150</text>
 <text x="400" y="89" font-size="23" fill="#bbd3f2" text-anchor="middle">Pull requests</text>
@@ -47,7 +47,7 @@ text {font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
 <text x="307" y="137" font-size="23" fill="#7190b5" text-anchor="middle">0</text>
 <text x="307" y="285" font-size="24" fill="#9cb6d7" text-anchor="middle">05</text>
 <g clip-path="url(#plot)"><title>2026-06: 459</title>
-<rect class="guide" x="349" y="177" width="40" height="76" fill="#489aff" opacity=".19"/>
+<rect class="guide" x="349" y="181" width="40" height="72" fill="#489aff" opacity=".19"/>
 <rect class="tile" x="349" y="245" width="40" height="8" rx="1" fill="#489aff" style="animation-delay:0.50s"/>
 <rect class="tile" x="349" y="235" width="40" height="8" rx="1" fill="#489aff" style="animation-delay:0.58s"/>
 <rect class="tile" x="349" y="225" width="40" height="8" rx="1" fill="#489aff" style="animation-delay:0.66s"/>
@@ -55,7 +55,7 @@ text {font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
 <rect class="tile" x="349" y="205" width="40" height="8" rx="1" fill="#489aff" style="animation-delay:0.82s"/>
 <rect class="tile" x="349" y="195" width="40" height="8" rx="1" fill="#489aff" style="animation-delay:0.90s"/>
 <rect class="tile" x="349" y="185" width="40" height="8" rx="1" fill="#489aff" style="animation-delay:0.98s"/>
-<rect class="tile" x="349" y="177" width="40" height="6" rx="1" fill="#489aff" style="animation-delay:1.06s"/>
+<rect class="tile" x="349" y="181" width="40" height="2" rx="1" fill="#489aff" style="animation-delay:1.06s"/>
 </g>
 <text x="369" y="137" font-size="23" fill="#e8f4ff" text-anchor="middle">459</text>
 <text x="369" y="285" font-size="24" fill="#9cb6d7" text-anchor="middle">06</text>
@@ -79,18 +79,18 @@ text {font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
 <text x="555" y="137" font-size="23" fill="#e8f4ff" text-anchor="middle">36</text>
 <text x="555" y="285" font-size="24" fill="#9cb6d7" text-anchor="middle">09</text>
 <g clip-path="url(#plot)"><title>2026-10: 53</title>
-<rect class="guide" x="597" y="244" width="40" height="9" fill="#489aff" opacity=".19"/>
+<rect class="guide" x="597" y="245" width="40" height="8" fill="#489aff" opacity=".19"/>
 <rect class="tile" x="597" y="245" width="40" height="8" rx="1" fill="#489aff" style="animation-delay:0.90s"/>
 </g>
 <text x="617" y="137" font-size="23" fill="#e8f4ff" text-anchor="middle">53</text>
 <text x="617" y="285" font-size="24" fill="#9cb6d7" text-anchor="middle">10</text>
 <g clip-path="url(#plot)"><title>2026-11: 60</title>
-<rect class="guide" x="659" y="243" width="40" height="10" fill="#489aff" opacity=".19"/>
+<rect class="guide" x="659" y="244" width="40" height="9" fill="#489aff" opacity=".19"/>
 <rect class="tile" x="659" y="245" width="40" height="8" rx="1" fill="#489aff" style="animation-delay:1.00s"/>
 </g>
 <text x="679" y="137" font-size="23" fill="#e8f4ff" text-anchor="middle">60</text>
 <text x="679" y="285" font-size="24" fill="#9cb6d7" text-anchor="middle">11</text>
-<g clip-path="url(#plot)"><title>2026-12: 595</title>
+<g clip-path="url(#plot)"><title>2026-12: 626</title>
 <rect class="guide" x="721" y="155" width="40" height="98" fill="#50f4aa" opacity=".19"/>
 <rect class="tile" x="721" y="245" width="40" height="8" rx="1" fill="#50f4aa" style="animation-delay:1.10s"/>
 <rect class="tile" x="721" y="235" width="40" height="8" rx="1" fill="#50f4aa" style="animation-delay:1.18s"/>
@@ -103,6 +103,6 @@ text {font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
 <rect class="tile" x="721" y="165" width="40" height="8" rx="1" fill="#50f4aa" style="animation-delay:1.74s"/>
 <rect class="tile" x="721" y="155" width="40" height="8" rx="1" fill="#50f4aa" style="animation-delay:1.82s"/>
 </g>
-<text x="741" y="137" font-size="23" fill="#e8f4ff" text-anchor="middle">595</text>
+<text x="741" y="137" font-size="23" fill="#e8f4ff" text-anchor="middle">626</text>
 <text x="741" y="285" font-size="24" fill="#50f4aa" text-anchor="middle">12</text></g>
 </svg>

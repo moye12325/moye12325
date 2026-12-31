@@ -25,18 +25,18 @@
 ![每月公开提交，绿色为本月](assets/activity.svg)
 
 **2026.01 – 2026.12** · 公开贡献<br>
-1,557 次提交 · 151 个 PR · 8 个仓库
+1,571 次提交 · 152 个 PR · 8 个仓库
 <!-- /profile:stats -->
 
 ### `git log` · 最近提交
 
 <!-- profile:commits -->
-- `12-31` **[Vestige](https://github.com/moye12325/Vestige/commit/260db334506ba78041edb3a71f1d3539d9454e54)** · pin the isolated API trial, verify engine parity and separate release gates
-- `12-31` **[Vestige](https://github.com/moye12325/Vestige/commit/899377479bd4f718396dd11cde7ef54c393520fe)** · verify bilingual site downloads and copied SHA256 commands against the published vers…
+- `12-31` **[Vestige](https://github.com/moye12325/Vestige/commit/1116698bedc88615aa9afa60ea70853570d1bf74)** · show live develop previews during drags and refine from the original input
+- `12-31` **[Vestige](https://github.com/moye12325/Vestige/commit/7bf0b14c34776c2abe88a81cd7d9c7e885412c9a)** · frame selected originals directly from grid, preview and compare, including RAW
+- `12-31` **[codex-provider-hub](https://github.com/AI-Routing-Research-Institute/codex-provider-hub/commit/2edb8899eeeab96d1064cbdd59f5d837fe3506cb)** · 🐞 fix(codex): 阻止失败推理膨胀，统一重试次数并恢复旧会话
 - `12-31` **[Blog](https://github.com/moye12325/moye12325.github.io/commit/5602d794b67934fe5d05857c8974fc2a63db0f13)** · 记录 R14：复核四个 PR 的合并与远端分支清理
 - `12-31` **[Blog](https://github.com/moye12325/moye12325.github.io/commit/10e69ccdad773b01d3ccbcbe3d337dc96185bfef)** · 隐私：同步下架，避免分支预览重新公开（R12）
 - `12-31` **[codex-provider-hub](https://github.com/AI-Routing-Research-Institute/codex-provider-hub/commit/592a4b00d41aaa036a335509c4506b2dd375edd0)** · 🐞 fix(proxy): 隔离失败推理避免重试放大下一轮请求
-- `12-29` **[FuckTUN](https://github.com/moye12325/FuckTUN/commit/6a1ae4ac0356751649733ac902ed502516538416)** · point README, bilingual site and handoff to published v0.5.0
 <!-- /profile:commits -->
 
 ### `ls ~/projects` · 开源与协作

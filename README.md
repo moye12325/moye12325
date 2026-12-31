@@ -24,15 +24,15 @@
 <!-- profile:stats -->
 ![每月公开提交，绿色为本月](assets/activity.svg)
 
-**2026.01 – 2026.12** · 公开贡献<br>
-1,571 次提交 · 152 个 PR · 8 个仓库
+**2026.02 – 2027.01** · 公开贡献<br>
+1,575 次提交 · 152 个 PR · 8 个仓库
 <!-- /profile:stats -->
 
 ### `git log` · 最近提交
 
 <!-- profile:commits -->
-- `12-31` **[Vestige](https://github.com/moye12325/Vestige/commit/1116698bedc88615aa9afa60ea70853570d1bf74)** · show live develop previews during drags and refine from the original input
-- `12-31` **[Vestige](https://github.com/moye12325/Vestige/commit/7bf0b14c34776c2abe88a81cd7d9c7e885412c9a)** · frame selected originals directly from grid, preview and compare, including RAW
+- `12-31` **[Vestige](https://github.com/moye12325/Vestige/commit/c44c2992deb4c12682953e29b065e0921597d1a4)** · perf(T12): reuse exact tone samples and skip neutral endpoint powers during preview
+- `12-31` **[Vestige](https://github.com/moye12325/Vestige/commit/eadabfb8fe8f4c0a899da593d2e06f948106b39b)** · develop checked grid photos in review order without reselecting batch targets
 - `12-31` **[codex-provider-hub](https://github.com/AI-Routing-Research-Institute/codex-provider-hub/commit/2edb8899eeeab96d1064cbdd59f5d837fe3506cb)** · 🐞 fix(codex): 阻止失败推理膨胀，统一重试次数并恢复旧会话
 - `12-31` **[Blog](https://github.com/moye12325/moye12325.github.io/commit/5602d794b67934fe5d05857c8974fc2a63db0f13)** · 记录 R14：复核四个 PR 的合并与远端分支清理
 - `12-31` **[Blog](https://github.com/moye12325/moye12325.github.io/commit/10e69ccdad773b01d3ccbcbe3d337dc96185bfef)** · 隐私：同步下架，避免分支预览重新公开（R12）
